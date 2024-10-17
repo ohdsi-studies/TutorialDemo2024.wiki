@@ -1,0 +1,3 @@
+# Demo Tutorial Protocol
+
+In this study we will perform characterization, estimation and prediction analyses using data mapped to the OMOP CDM for ...
